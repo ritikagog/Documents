@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Implementation Example</title>
+    
+    <link rel="stylesheet" href="Display.css">
+
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color:burlywood;
+        }
+        tr:nth-child(even) {
+            background-color: burlywood;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Project Overview</h1>
+    <p>This page demonstrates the three ways to apply CSS.</p>
+
+    <table>
+        <tr>
+            <th>Feature</th>
+            <th>Status</th>
+        </tr>
+        <tr>
+            <td style="color: brown;font-weight: bold;">External CSS</td>
+            <td>Linked</td>
+        </tr>
+        <tr>
+            <td id="urgent-cell" style="color: brown;font-weight: bold;">
+                Urgent Priority
+            </td>
+            <td>Action Required</td>
+        </tr>
+    </table>
+
+</body>
+</html>

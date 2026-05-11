@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Practical No: 7</title>
+</head>
+<body>
+
+    <div>
+        <h2>Current date and time</h2>
+        <p id="time"></p>
+    </div>
+
+    <hr>
+
+    <div>
+        <p id="msg">Welcome</p>
+        <button onclick="textChange()">Change</button>
+    </div>
+
+    <hr>
+
+    <div>
+        <h3>Student List</h3>
+        <ul id="list"></ul>
+        <button onclick="Add()">Add Student</button>
+    </div>
+
+    <div>
+        <h3>Remove Student</h3>
+        <button onclick="Remove()">Remove</button>
+    </div>
+
+    <script>
+        // Function to show and update current time
+        function showTime() {
+            let now = new Date();
+            document.getElementById("time").innerHTML = now.toLocaleString();
+        }
+        
+        // Update time every second
+        setInterval(showTime, 1000);
+
+        // Function to change the welcome text
+        function textChange() {
+            document.getElementById("msg").innerHTML = "Have a nice day!";
+        }
+
+        let count = 1;
+
+        // Function to add a student to the list
+        function Add() {
+            let list = document.getElementById("list");
+            let li = document.createElement("li");
+            li.textContent = "Student " + count;
+            list.appendChild(li);
+            count++;
+        }
+
+        // Function to remove the last student from the list
+        function Remove() {
+            let list = document.getElementById("list");
+            if (list.lastChild) {
+                list.removeChild(list.lastChild);
+            } else {
+                alert("List is empty");
+            }
+        }
+    </script>
+
+</body>
+</html>
